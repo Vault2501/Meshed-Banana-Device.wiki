@@ -39,7 +39,7 @@ Here a short overview of what works and what does not work yet:
 
 - Group chat
 - A lot I can't think of right now
-For more details on reticulum features and a road map, please check out the [documentation on reticulum](https://markqvist.github.io/Reticulum/manual/)
+- For more details on reticulum features and a road map, please check out the [documentation on reticulum](https://markqvist.github.io/Reticulum/manual/)
 
 
 ## FAQ
