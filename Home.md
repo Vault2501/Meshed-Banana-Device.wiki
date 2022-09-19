@@ -25,7 +25,7 @@ Here a short overview of what works and what does not work yet:
 - SMS like direct 1on1 chat using a terminal application or an Android phone
 - Serving and accessing pages written in a markdown like language
 - Sending and receiving files
-- Using the reticulum capable Sideband Android App
+- Using the reticulum capable [Sideband Android App](https://unsigned.io/sideband/)
 
 ### Not working
 - Group chat
