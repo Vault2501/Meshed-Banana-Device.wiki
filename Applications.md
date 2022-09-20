@@ -11,4 +11,4 @@ This page will be expanded once more applications become available.
 ## Sideband
 [Sideband](https://github.com/markqvist/Sideband) is an reticulum 1:1 chat application for Android that can be used with Meshed Banana via Wifi.<br>
 **Status** Connection with Meshed Banana untested<br>
-![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/applications/sideband.png")
+![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/applications/sideband.png)
