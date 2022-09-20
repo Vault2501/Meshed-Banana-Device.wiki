@@ -81,4 +81,4 @@ Approx. 4cm:<br>
 2 x Green<br>
 2 x Blue<br>
 
-Continue with [soldering in the wires](BUILD.md)
+Continue with the [build instructions](Build.md)
