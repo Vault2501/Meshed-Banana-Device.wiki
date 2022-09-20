@@ -2,7 +2,8 @@
 
 **Notes**
 
-- TXD/RXD lines have to be crossed for a serial connection. This is achieved by switching the blue and green wire when soldering it into TXD and RXD connection, as seen in the pictures below.
+- TXD/RXD lines have to be crossed for a serial connection.
+This is achieved by switching the blue and green wire when soldering it into TXD and RXD connection, as seen in the pictures below.
 - The TTGO LORA32 board is powered through the 3.3V pins from the Banana Pi Zero M2
 - If you plan to use an HDMI monitor instead of a FTDI<->USB adapter, you can skip installing the debug connections (Steps 1 and 5)
 - Your FTDI<->USB Adapter might have a different pinout, please make sure you put the pins into the Dupont connector accordingly (RXD/TXD lines crossed!).
@@ -11,7 +12,6 @@
 1. Solder the 3 cables for the debug connection and 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
-  <img width="49%" src="pictures/build/Step1a.jpg">
   <img width="49%" src="pictures/build/Step1b.png">
 </p>
 
@@ -19,7 +19,6 @@
 2. Solder the 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
-  <img width="49%" src="pictures/build/Step2a.jpg">
   <img width="49%" src="pictures/build/Step2b.png">
 </p>
 
@@ -27,7 +26,6 @@
 3. Solder the 4 cables for the connection with the Banana Pi Zero M2 to the TTGO LORA32
 
 <p align="left" width="60%">
-  <img width="49%" src="pictures/build/Step3a.jpg">
   <img width="49%" src="pictures/build/Step3b.png">
 </p>
 
@@ -53,4 +51,4 @@
 </p>
 
 
-Continue with the [Assembly of the parts)(Assembly.md)
+Continue with the [Assembly instruction](Assembly.md)
