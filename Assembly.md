@@ -66,4 +66,4 @@ This section describes on how to put all parts together.
 </p>
 
 Congratulations. You have assembled your Meshed Banana.<br>
-Please continue with the [Initial Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup.md)
+Please continue with the [Initial Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup)
