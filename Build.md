@@ -11,45 +11,45 @@
 1. Solder the 3 cables for the debug connection and 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step1a.jpg">
-  <img width="49%" src="images/build/Step1b.png">
+  <img width="49%" src="pictures/build/Step1a.jpg">
+  <img width="49%" src="pictures/build/Step1b.png">
 </p>
 
 
 2. Solder the 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step2a.jpg">
-  <img width="49%" src="images/build/Step2b.png">
+  <img width="49%" src="pictures/build/Step2a.jpg">
+  <img width="49%" src="pictures/build/Step2b.png">
 </p>
 
 
 3. Solder the 4 cables for the connection with the Banana Pi Zero M2 to the TTGO LORA32
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step3a.jpg">
-  <img width="49%" src="images/build/Step3b.png">
+  <img width="49%" src="pictures/build/Step3a.jpg">
+  <img width="49%" src="pictures/build/Step3b.png">
 </p>
 
 
 4. Join the JST-SM connectors with the 4 cables connecting Banana Pi Zero and TTGO LORA32
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step4.jpg">
+  <img width="49%" src="pictures/build/Step4.jpg">
 </p>
 
 
 5. Join the Dupont connector with the three debug cables from the Banana Pi Zero M2
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step5.jpg">
+  <img width="49%" src="pictures/build/Step5.jpg">
 </p>
 
 
 6. Banana Pi Zero M2, TTGO LORA32 and a FTDI<->USB adapter connected
 
 <p align="left" width="60%">
-  <img width="49%" src="images/build/Step6.jpg">
+  <img width="49%" src="pictures/build/Step6.jpg">
 </p>
 
 
