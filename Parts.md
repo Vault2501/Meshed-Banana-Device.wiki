@@ -81,4 +81,4 @@ Approx. 4cm:<br>
 2 x Green<br>
 2 x Blue<br>
 
-Continue with the [build instructions](Build.md)
+Continue with the [build instructions](Build)
