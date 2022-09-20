@@ -51,4 +51,4 @@ This is achieved by switching the blue and green wire when soldering it into TXD
 </p>
 
 
-Continue with the [Assembly instruction](Assembly.md)
+Continue with the [Assembly instruction](Assembly)
