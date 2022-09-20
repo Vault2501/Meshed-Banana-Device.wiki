@@ -67,12 +67,3 @@ This section describes on how to put all parts together.
 
 Congratulations. You have assembled your Meshed Banana.<br>
 Please continue with the [Initial Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup.md)
-
-
-11. One of:
-  - Attach an serial<->USB adapter to the debug port and connect it via USB with your PC.
-  - Connect a monitor via the HDMI port.
-</p>
-<p align="left" width="60%">
-  <img width="49%" src="pictures/assembly/Step11.jpg">
-</p>

@@ -9,14 +9,14 @@ This is achieved by switching the blue and green wire when soldering it into TXD
 - Your FTDI<->USB Adapter might have a different pinout, please make sure you put the pins into the Dupont connector accordingly (RXD/TXD lines crossed!).
 
 
-1. Solder the 3 cables for the debug connection and 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
+1. Solder the 3 cables for the debug connection to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
   <img width="49%" src="pictures/build/Step1b.png">
 </p>
 
 
-2. Solder the 4 cables for the connection with the LORA3 to the Banana Pi Zero M2 
+2. Solder the 4 cables for the connection with the LORA32 to the Banana Pi Zero M2 
 
 <p align="left" width="60%">
   <img width="49%" src="pictures/build/Step2b.png">
