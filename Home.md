@@ -11,13 +11,13 @@ Instructions on how to build an Armbian image can be found in the [Meshed Banana
 A pre built Meshed Banana OS image with reticulum stack and configuration is available on [Google Drive](https://drive.google.com/file/d/1DScvHtO_SD-lXaykb0QlwCe_j3PSC_U4/view?usp=sharing).
 
 ## Instructions
-- [Parts](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Parts.md)
-- [Build](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Build.md)
-- [Assembly](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Assembly.md)
+- [Parts](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Parts)
+- [Build](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Build)
+- [Assembly](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Assembly)
 
 ## Usage
-- [Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup.md)
-- [Applications](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Applications.md)
+- [Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup)
+- [Applications](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Applications)
 
 ## Features
 Reticulum, despite its stability, is still in an early stage. Therefor a number of features have not yet been implemented.<br>
