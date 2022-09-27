@@ -32,14 +32,14 @@ Edit value for `wpa_passphrase` in `/etc/hostapd.conf`
 ### Apply changes
 `systemctl restart hostapd`
 
-### Switch to WiFi Client Mode
+## Switch to WiFi Client Mode
 To switch MeshedBanana from Accass Point to WiFi client, run
 ```
 wifi_mode.sh ap
 ```
 If you already had a WiFi connection configured, MeshedBanana will connect to it.
 
-### Connect to Wifi Network
+## Connect to Wifi Network
 ```
 nmtui-connect
 ```
