@@ -23,9 +23,9 @@ Meshed Banana can be run as client in an existing WiFi network and act as LoRa r
 ### Access Point
 If MeshedBanana is in Access Point mode, it can be connected to from a computer or smartphone via WiFi.
 
-**Default SSID** MeshedBananaXXXXX
+**Default SSID** `MeshedBananaXXXXX`
 
-**Default Passphrase** 012345678
+**Default Passphrase** `012345678`
 
 ### Client
 If MeshedBanana is configured as WiFi client, you can connect to an existing WiFi network with
