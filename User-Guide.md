@@ -34,7 +34,7 @@ sudo nm-tui
 ```
 
 ### Routing
-By default, MeshedBanana acts as router between devices connected via WiFi and other MeshedBananas or Reticulum LoRa nodes in Client and in Access Point mode. Simply turn it on.
+By default, MeshedBanana acts as router between devices connected via WiFi and other MeshedBananas/Reticulum-LoRa nodes in Client and in Access Point mode. Simply turn it on.
 
 ### Nomadnet
 You can also run the messaging application nomadnet on the MeshedBanana
