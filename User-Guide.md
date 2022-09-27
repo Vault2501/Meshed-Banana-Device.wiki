@@ -7,8 +7,9 @@ Connect a micro usb power cable to the usb port on top, close to the smll antenn
 ## Login
 MeshedBanana comes with a default user that has reticulum and tools installed.
 
-**Username** nomad
-**Password** nomad 
+**Username** `nomad`
+
+**Password** `nomad` 
 
 ## Change Password
 It is highly recommended to change to user password. Login as user and run
