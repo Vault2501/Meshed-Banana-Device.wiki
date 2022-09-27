@@ -30,7 +30,7 @@ If MeshedBanana is in Access Point mode, it can be connected to from a computer 
 ### Client
 If MeshedBanana is configured as WiFi client, you can connect to an existing WiFi network with
 ```
-sudo nm-tui
+sudo nmtui-connect
 ```
 
 ### Routing
