@@ -6,6 +6,9 @@ Meshed Banana is LoRa Router for the Reticulum Mesh protocol. It consists of a E
 ## Price
 All parts currently cost about 80 Euros.
 
+## Features
+- [Features](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Features)
+
 ## Case
 - [Case](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Case)
 
@@ -20,9 +23,6 @@ All parts currently cost about 80 Euros.
 ## Usage
 - [Admin Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide)
 - [User Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/User-Guide)
-
-## Features
-- [Features](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Features)
 
 ## FAQ
 - [FAQ](https://github.com/Vault2501/Meshed-Banana-Device/wiki/FAQ)
