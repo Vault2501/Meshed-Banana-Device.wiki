@@ -1,5 +1,3 @@
-# Assembly
-
 This section describes on how to put all parts together.
 
 
