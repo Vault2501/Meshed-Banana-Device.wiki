@@ -10,8 +10,7 @@ All parts currently cost about 80 Euros.
 All files for the 3D printed case are included in this repo, the stl files are also available on [thingiverse](https://www.thingiverse.com/thing:5359788).
 
 ## OS Image
-Instructions on how to build an Armbian image can be found in the [Meshed Banana Image repo](https://github.com/Vault2501/Meshed-Banana-image)<br>
-Pre built [Meshed Banana OS images](https://github.com/Vault2501/Meshed-Banana-image/wiki/Images) with reticulum stack and configuration.
+- [Images](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Images)
 
 ## Instructions
 - [Parts](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Parts)
