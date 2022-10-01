@@ -17,7 +17,7 @@ Pre built [Meshed Banana OS images](https://github.com/Vault2501/Meshed-Banana-i
 
 ## Usage
 - [Admin Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide)
-- [Applications](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Applications)
+- [User Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/User-Guide)
 
 ## Features
 Reticulum, despite its stability, is still in an early stage. Therefor a number of features have not yet been implemented.<br>
