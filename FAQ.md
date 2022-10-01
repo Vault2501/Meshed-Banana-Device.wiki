@@ -1,4 +1,3 @@
-# FAQ
 **Q:** Why a Banana Pi Zero?<br>
 **A:**<br>
 Simply due to the sparsity of the Raspberry Pi Zero, the Banana Pi version was chosen as it has the same size and thus can be exchanged, giving you the option of a Meshed Raspberry. All build instructions given here can also be applied to a Raspberry Pi zero, only the Banana Pi Zero disk image will not work on a Raspberry Pi.
