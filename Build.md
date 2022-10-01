@@ -1,5 +1,3 @@
-# Build
-
 **Notes**
 
 - TXD/RXD lines have to be crossed for a serial connection.
