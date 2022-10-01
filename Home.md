@@ -16,7 +16,7 @@ Pre built [Meshed Banana OS images](https://github.com/Vault2501/Meshed-Banana-i
 - [Assembly](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Assembly)
 
 ## Usage
-- [Setup](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Setup)
+- [Admin Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide)
 - [Applications](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Applications)
 
 ## Features
