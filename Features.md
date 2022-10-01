@@ -1,9 +1,11 @@
 
 
-
-
-
 # Meshed Banana
+Meshed Banana comes with a minimal Armbian Ubuntu Jammy image with pre installed reticulum stack, the console example applications and the Sideband app installed for a precreated user. It creates a LoRa interface and automatically connects with other Reticulum based LoRa devices. To enable other devices to communicate via this LoRa network, it can either be setup as client within an existing WiFi network or as a stand alone WiFi access point for other devices to connect to.
+
+## Access Point
+
+## Client
 
 # Reticulum
 [Reticulum](https://unsigned.io/projects/reticulum/) ist the network stack used for LoRa and other networl mesh functionality.
