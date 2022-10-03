@@ -4,7 +4,8 @@ Meshed Banana is LoRa Router for the Reticulum Mesh protocol. It consists of a E
 <img src="https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/Meshed_Banana.jpg" width="160">
 
 
-## Features
+## About
+- [Use Case](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Use-Case)
 - [Features](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Features)
 
 ## Usage
