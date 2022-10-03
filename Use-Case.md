@@ -1,0 +1,1 @@
+![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/usecases/MeshedBanana_citymesh.png)
