@@ -1,5 +1,5 @@
 # Example use cases
-These are just examples on how Meshed Banana can be deployed to provide reticulum connectivity to devices. Please be awaer that reticulum is a own network stack, that requires applications supporting it, **you can not route tcp traffic over the lora links**.
+These are just examples on how Meshed Banana can be deployed to provide reticulum connectivity to devices. Please be awaer that reticulum is a own network stack, that requires applications supporting it, **you can not route tcp traffic over the LoRa links**.
 
 ## House to House
 In this setup, a LoRa network is created between different WiFi networks. This way the participants can securely and reliable communicate within their local mesh, but also can coonnect with other mesh networks via the internet.
