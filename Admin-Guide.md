@@ -1,5 +1,14 @@
 Instructions for setting up and common administrative tasks on the MeshedBanana.
 
+# Flash reticulum firmware to ESP32
+In order to use the ESP32 LoRa device with reticulum, you need to flash the corresponding firmware on it first. Currently this is not possible from within the Meshed Banana itself (this will be addressed in future versions).
+
+In order to flash the firmware, please follow these steps:
+- Unplug the Meshed Banana from power
+- Connect the ESP32 via the usb connector on the side of the Meshed Banana to a Linux system
+- run `rnodeconf -a` to detect the ESP32 and flash it. For details please see the [rnodeconf documentation](https://github.com/markqvist/rnodeconfigutil/blob/master/README.md)
+- Unplug the ESP and connect the power again to the Meshed Banana
+
 # Copy image to SD Card
 - [Build](https://github.com/Vault2501/Meshed-Banana-image/wiki/Build-Meshed-Banana-Image) or [download](https://github.com/Vault2501/Meshed-Banana-image/wiki/Images) the Meshed Banana Armbian OS image
 - Extract the image
