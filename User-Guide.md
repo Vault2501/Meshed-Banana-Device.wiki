@@ -92,7 +92,7 @@ In case you have to change the LoRa configuration for reticulum, you can run a s
 # Local Applications
 ## Nomadnet
 [Nomadnet](https://github.com/markqvist/nomadnet) is a terminal based chat application that allows secure 1:1 chats over the reticulum network.<br>
-![](![](pictures/usage/vnc_NomadNet.png)
+![](pictures/usage/vnc_NomadNet.png)
 You can run it directly on Meshed Banana.
 
 ### Via ssh/console
@@ -110,7 +110,7 @@ You can run it directly on Meshed Banana.
 ## Sideband
 **PLEASE NOTE - SIDEBAND CURRENTLY IS NOT WORKING ON THE BANANA PI ZERO - UNDER INVESTIGATION**
 [Sideband](https://github.com/markqvist/Sideband) is an reticulum 1:1 chat application for Android that can be used with Meshed Banana via Wifi.<br>
-![](![](pictures/usage/vnc_Sideband.png)
+![](pictures/usage/vnc_Sideband.png)
 
 ### Via vnc
 - Connect via vnc
