@@ -20,13 +20,14 @@ Connect a micro usb power cable to the usb port on top, close to the small anten
 After turning on, please wait for approx 5min on the first boot for the system to configure. After that, let your Phone/Laptop search for WiFi networks and connect to the one called `Meshed-Banana-XXXX` (XXXX being a random number). The Password is `ChangeMe`.
 
 ## Web UI
-Once connected, you can open a browser window and go to `192.168.50.1`. Login with username`admin` and password `secret`.
+Once connected, you can open a browser window and go to `192.168.50.1`.<br>
+Login with username`admin` and password `secret`.
 
 ## ssh
 You can login to the system with `ssh nomad@192.168.50.1` with password `nomad`.
 
 ## vnc
-You can connect to a Desktop running on the system at `vnc://192.168.50.1:5900` and then login ther using the nomad user account.
+You can connect to a Desktop running on the system at `vnc://192.168.50.1:5900` and then login there using the nomad user account.
 
 # Security
 As all accounts on the system are precreated and have default passwords, it is highly recommended to change your passwords on first power up
