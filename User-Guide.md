@@ -11,21 +11,25 @@ Connect a micro usb power cable to the usb port on top, close to the small anten
 **Password** `nomad` 
 
 ### Accesspoint
-**SSID** `Meshed-Banana-XXXX`
+**SSID** `Meshed-Banana-XXXX`<br>
 **Password** `ChangeMe`
 
 ### Accesspoint Web UI
-**Username** `admin`
+**Username** `admin`<br>
 **Password** `secret`
 
 ## Access
 - Connect to WiFi
+
 After turning on, please wait for approx 5min on the first boot for the system to configure. After that, let your Phone/Laptop search for WiFi networks and connect to the one called `Meshed-Banana-XXXX` (XXXX being a random number). The Password is `ChangeMe`.
 - Web UI
+
 Once connected, you can open a browser window and go to `192.168.50.1`. Login with username`admin` and password `secret`.
 - ssh
+
 You can login to the system with `ssh nomad@192.168.50.1` with password `nomad`.
 - vnc
+
 You can connect to a Desktop running on the system at `vnc://192.168.50.1:5900` and then login ther using the nomad user account.
 
 ## Security
@@ -34,6 +38,7 @@ As all accounts on the system are precreated and have default passwords, it is h
 ### Local User
 - login via ssh (see above)
 - change password
+
 `passwd nomad`
 
 ### Accesspoint
@@ -49,6 +54,7 @@ If you have an existing Wifi network in reach, you can connect MeshedBanana to i
 - If your local WiFi networks are not shown, click rescan
 - Enter your WiFi Password for the network you want connect to and click `Add`
 - Click on Networking to see the network address assigned to the system from the WiFi network.
+
 You can now also access MeshedBanana via the assigned from your local WiFi network via the assigned IP adress
 
 ## Reticulum
@@ -68,12 +74,15 @@ You can run it directly on Meshed Banana.
 
 #### Via ssh/console
 - Login via ssh
+
 `ssh nomad@192.168.50.1`
 - Start it
+
 `nomadnet`
 
 #### Via vnc
 - Connect via vnc
+
 `vncclient 192.168.50.1:5900`
 - login at the desktop
 - Doublclick the `NomadNet` Icon
@@ -84,6 +93,8 @@ You can run it directly on Meshed Banana.
 ![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/applications/sideband.png)
 
 #### Via vnc
+- Connect via vnc
+
 `vncclient 192.168.50.1:5900`
 - login at the desktop
 - Doublclick the `Sideband` Icon
