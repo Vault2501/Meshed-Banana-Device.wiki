@@ -16,7 +16,7 @@ Connect a micro usb power cable to the usb port on top, close to the small anten
 **Password** `secret`
 
 # Access
-## Connect to WiFi
+## Connect to Meshed Banana WiFi
 After turning on, please wait for approx 5min on the first boot for the system to configure. After that, let your Phone/Laptop search for WiFi networks and connect to the one called `Meshed-Banana-XXXX` (XXXX being a random number). The Password is `ChangeMe`.
 
 ## Web UI
