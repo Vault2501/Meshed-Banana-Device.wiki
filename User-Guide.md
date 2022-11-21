@@ -63,6 +63,11 @@ In case you do not see the announcements, run nomadnet on MeshedBanana and manua
 
 # LoRa
 LoRa connectivity works automatically as soon as other Reticulum/LoRa devices are in reach.
+In case you have to change the LoRa configuration for reticulum, you can run a small tool
+- Login via ssh
+  `ssh nomad@192.168.50.1`
+- run it
+  `lora_config.sh`
 
 # Local Applications
 ## Nomadnet
