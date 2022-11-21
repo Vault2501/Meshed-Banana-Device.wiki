@@ -18,17 +18,27 @@ Connect a micro usb power cable to the usb port on top, close to the small anten
 # Access
 ## Connect to Meshed Banana WiFi
 After turning on, please wait for approx 5min on the first boot for the system to configure. After that, let your Phone/Laptop search for WiFi networks and connect to the one called `Meshed-Banana-XXXX` (XXXX being a random number). The Password is `ChangeMe`.<br>
+<br>
 ![](pictures/usage/MeshedBanana_WiFi.png)
+<br>
 
-## Web UI
+## RaspAP Web UI
 Once connected, you can open a browser window and go to `192.168.50.1`.<br>
-Login with username`admin` and password `secret`.
+Login with username`admin` and password `secret` to the RaspAP Web UI.<br>
+<br>
+![](pictures/usage/RaspAP_Dashboard.png)
+<br>
 
 ## ssh
 You can login to the system with `ssh nomad@192.168.50.1` with password `nomad`.
 
 ## vnc
-You can connect to a Desktop running on the system at `vnc://192.168.50.1:5900` and then login there using the nomad user account.
+You can connect to a Desktop running on the system at `vnc://192.168.50.1:5900` and then login there using the nomad user account.<br>
+<br>
+![](pictures/usage/vnc_login.png)<br>
+<br>
+![](pictures/usage/vnc_desktop.png)
+<br>
 
 # Security
 As all accounts on the system are precreated and have default passwords, it is highly recommended to change your passwords on first power up
@@ -38,19 +48,25 @@ As all accounts on the system are precreated and have default passwords, it is h
 - change password
   `passwd nomad`
 
-## Accesspoint
-The password as well as the ssid for the accesspoint can be changed in the WebUI under `Accesspoint`
+## Access Point
+The password as well as the ssid for the accesspoint can be changed in the WebUI under `Accesspoint`<br>
+<br>
+![](pictures/usage/RaspAP_Hotspot_security.png)
+<br>
 
 ## WebUI
-The password for the `admin` account of the WebUI can be changed in the WebUI under `Authentication`
+The password for the `admin` account of the WebUI can be changed in the WebUI under `Authentication`<br>
+<br>
+![](pictures/usage/RaspAP_Authentication.png)
+<br>
 
 # Connect to existing WiFi
 If you have an existing Wifi network in reach, you can connect MeshedBanana to it using the Web UI:
-- Login to `192.168.50.1`
-- Click on `WiFi Client`
+- Login to `192.168.50.1` ![](pictures/usage/RaspAP_Dashboard.png)
+- Click on `WiFi Client` ![](pictures/usage/RaspAP_WiFi_client.png)
 - If your local WiFi networks are not shown, click `rescan`
 - Enter your WiFi Password for the network you want connect to and click `Add`
-- Click on `Networking` to see the network address assigned to the system from the WiFi network.
+- Click on `Networking` to see the network address assigned to the system from the WiFi network. ![](pictures/usage/RaspAP_Networking.png)
 
 You can now also access MeshedBanana from your local WiFi network via the assigned IP address
 
@@ -65,7 +81,9 @@ In case you do not see the announcements, run nomadnet on MeshedBanana and manua
 
 # LoRa
 LoRa connectivity works automatically as soon as other Reticulum/LoRa devices are in reach.
-In case you have to change the LoRa configuration for reticulum, you can run a small tool
+In case you have to change the LoRa configuration for reticulum, you can run a small tool<br>
+<br>
+![](pictures/usage/vnc_lora_config.png)
 - Login via ssh
   `ssh nomad@192.168.50.1`
 - run it
@@ -74,7 +92,7 @@ In case you have to change the LoRa configuration for reticulum, you can run a s
 # Local Applications
 ## Nomadnet
 [Nomadnet](https://github.com/markqvist/nomadnet) is a terminal based chat application that allows secure 1:1 chats over the reticulum network.<br>
-![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/applications/nomadnet.png)
+![](![](pictures/usage/vnc_NomadNet.png)
 You can run it directly on Meshed Banana.
 
 ### Via ssh/console
@@ -92,7 +110,7 @@ You can run it directly on Meshed Banana.
 ## Sideband
 **PLEASE NOTE - SIDEBAND CURRENTLY IS NOT WORKING ON THE BANANA PI ZERO - UNDER INVESTIGATION**
 [Sideband](https://github.com/markqvist/Sideband) is an reticulum 1:1 chat application for Android that can be used with Meshed Banana via Wifi.<br>
-![](https://github.com/Vault2501/Meshed-Banana-Device/wiki/pictures/applications/sideband.png)
+![](![](pictures/usage/vnc_Sideband.png)
 
 ### Via vnc
 - Connect via vnc
